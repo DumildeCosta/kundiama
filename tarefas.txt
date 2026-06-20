@@ -1,0 +1,64 @@
+1 - PNG da logo e Favicon
+
+	1.1 - Links header (já)
+	1.2 - Botão junta-te
+
+2 - Imagem fundo (já)
+	2.1 - Texto de Banner (já - melhorar)
+	2.2 - botão de solcitar serviço (já)
+	2.3 - video de apresentação
+
+3 - Logo de parceiros (já)
+
+4 - Texto sobre nós (já - melhorar)
+	4.1 - Missão, 
+	4.2 - visão, 
+	4.3 - metas,
+	4.4 - valores
+
+5 - Relatório simplificado (clientes, projectos, horas de suporte, equipa)
+
+6 - Serviços em Tabulações (já)
+
+7 - Secções não definidos pelo template
+
+8 - Serviços 
+	8.1 - Links de serviços
+
+9 - PORTFÓLIO
+	Categorias de fotos (já)
+	textos em cada foto (já)
+	link 
+
+10 - Testemunhos
+	10.1 - Textos
+	10.2 - Fotos
+	10.3 - Links redes sociais
+
+11 - Preçários de serviços (já)
+
+12 - Perguntas frequentes (Aprendizados do mês)
+
+13 - Equipa
+	13.1 - Fotos
+	13.2 - Textos
+	13.3 - Links de redes sociais
+
+14 - Contactos (já)
+	14.1 - Formulário
+
+15 - Rodapé
+	15.1 - Links úteis
+	15.2 - Newsletter
+
+16 - Footer informações
+	Links das redes sociais  
+
+====================================================================================
+PÁGINAS AUXILIARES      
+====================================================================================
+
+
+
+
+                    

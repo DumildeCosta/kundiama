@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conteúdo Teórico | Kundiama</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/repo/conteudo-teorico.css" rel="stylesheet">
+</head>
+<body>
+  <header class="repo-header">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="logo">Kundi<span>ama.</span></a>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="videos-explicativos.html">Vídeos</a>
+        <a href="guias-resumos.html">Guias</a>
+        <a href="biblioteca-por-tema.html">Biblioteca</a>
+      </nav>
+      <button class="btn-add" data-bs-toggle="modal" data-bs-target="#addBookModal">Adicionar livro</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="repo-banner">
+      <div class="container">
+        <p class="eyebrow">Repositório</p>
+        <h1>Conteúdo Teórico</h1>
+        <p class="subtitle">Livros, artigos e referências para leitura e estudo.</p>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="section-title">Livros disponíveis</h2>
+        <div class="search-box">
+          <i class="bi bi-search"></i>
+          <input type="text" id="searchBook" placeholder="Pesquisar livro...">
+        </div>
+      </div>
+      <div class="row g-4" id="bookList">
+        <div class="col-md-6 col-lg-4 book-card-item">
+          <article class="repo-card book-card">
+            <div class="card-top">
+              <span class="tag">Educação</span>
+              <span class="tag">PDF</span>
+            </div>
+            <h3>Fundamentos da Educação</h3>
+            <p class="author">Ana Costa</p>
+            <p class="description">Um guia introdutório com conceitos essenciais para o ensino e aprendizagem.</p>
+            <a href="#" class="btn-view">Abrir material</a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 book-card-item">
+          <article class="repo-card book-card">
+            <div class="card-top">
+              <span class="tag">Tecnologia</span>
+              <span class="tag">E-book</span>
+            </div>
+            <h3>Introdução à Inteligência Artificial</h3>
+            <p class="author">Miguel Sousa</p>
+            <p class="description">Conceitos básicos, aplicações práticas e exemplos de uso em ambientes acadêmicos.</p>
+            <a href="#" class="btn-view">Abrir material</a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 book-card-item">
+          <article class="repo-card book-card">
+            <div class="card-top">
+              <span class="tag">Pesquisa</span>
+              <span class="tag">Capítulo</span>
+            </div>
+            <h3>Metodologia da Pesquisa</h3>
+            <p class="author">Sara Mendes</p>
+            <p class="description">Estrutura, ética e método para organizar trabalhos científicos com qualidade.</p>
+            <a href="#" class="btn-view">Abrir material</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="addBookModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Adicionar livro</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="bookForm">
+            <div class="mb-3">
+              <label class="form-label">Título</label>
+              <input type="text" class="form-control" name="title" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Autor</label>
+              <input type="text" class="form-control" name="author" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Categoria</label>
+              <input type="text" class="form-control" name="category" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Tipo de arquivo</label>
+              <input type="text" class="form-control" name="type" placeholder="PDF, E-book, Capítulo...">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Descrição</label>
+              <textarea class="form-control" name="description" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Guardar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/repo/conteudo-teorico.js"></script>
+</body>
+</html>

@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title> Kundiama - DS </title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <!-- =======================================================
+    * Template Name: Presento
+    * Template URL: https://bootstrapmade.com/presento-bootstrap-corporate-template/
+    * Updated: Aug 07 2024 with Bootstrap v5.3.3
+    * Author: BootstrapMade.com
+    * License: https://bootstrapmade.com/license/
+    ======================================================== -->
+  </head>
+
+  <body class="index-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+      <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+        <a href="index.html" class="logo d-flex align-items-center me-auto">
+          <!-- Uncomment the line below if you also wish to use an image logo -->
+          <!-- <img src="assets/img/logo.png" alt=""> -->
+          <h1 class="sitename"> Kundi </h1>
+          <span>ama.</span>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#hero" class="active"> Home <br></a></li>
+            <li><a href="#about"> Sobre nós </a></li>
+            <li><a href="#services"> Serviços </a></li>
+            <li><a href="#portfolio"> Portfolio </a></li>
+            <li><a href="#team"> Repositório </a></li>
+            <li><a href="blog.html"> Blog </a></li>
+            
+            <li class="dropdown">
+              <a href="#"><span> Negócios </span> 
+                <i class="bi bi-chevron-down toggle-dropdown"></i>
+              </a>
+
+              <ul>
+                <li><a href="#"> Consultoria Académica </a></li>
+                
+                <li><a href="#"> Desenvolvimento de softwares </a></li>
+
+                <li><a href="#"> Errata </a></li>
+                
+                <li class="dropdown">
+                  <a href="#">
+                    <span> Outros </span> 
+                    <i class="bi bi-chevron-down toggle-dropdown"></i>
+                  </a>
+                  <ul>
+                    <li><a href="#"> Táxi </a></li>
+                    <li><a href="#"> Aluguer de Diversos </a></li>
+                    <li><a href="#"> Arrendamento Imobiliário </a></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="index.html#about"> Junta-te </a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <img src="assets/img/hero-bg1.jpg" alt="" data-aos="fade-in">
+
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <h2 data-aos="fade-up" data-aos-delay="100">
+              Consultoria Académica e Soluções inovadoras em I.T
+            </h2>
+
+            <p data-aos="fade-up" data-aos-delay="200">
+              Prestação de cuidados individualizados e personalizados.
+            </p>
+            <div class="d-flex mt-4" data-aos="fade-up" data-aos-delay="300">
+              <a href="#services" class="btn-get-started"> Solicite um serviço </a>
+
+              <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox btn-watch-video d-flex align-items-center">
+                <i class="bi bi-play-circle"></i>
+                <span> Apresentação </span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <!-- /Hero Section -->
+
+    <!-- LOGO DOS PARCEIROS
+    Clients Section -->
+    <section id="clients" class="clients section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-1.png" class="img-fluid" alt="">
+            </div>
+
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-2.png" class="img-fluid" alt="">
+            </div>
+
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-3.png" class="img-fluid" alt="">
+            </div>
+
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-4.png" class="img-fluid" alt="">
+            </div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-5.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-6.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-7.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-8.png" class="img-fluid" alt=""></div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Clients Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section section-bg dark-background">
+      <div class="container position-relative">
+        <div class="row gy-5">
+          <div class="content col-xl-5 d-flex flex-column" data-aos="fade-up" data-aos-delay="100">
+            <h3> Quem somos? </h3>
+            <p>
+              Kundiama é uma empresa de consultoria acadêmica oferecendo suporte personalizado
+              para alcance de metas acadêmicas e profissionais. 
+
+              Somos também especializados em desenvolvimento de softwares e aplicativos, 
+              oferecemos serviços personalizados para individuais e empresas que
+              buscam se destacar no mercado digital. 
+            </p>
+
+            <a href="#" class="about-btn align-self-center align-self-xl-start">
+              <span> SOBRE NÓS </span> 
+              <i class="bi bi-chevron-right"></i>
+            </a>
+          </div>
+
+          <div class="col-xl-7" data-aos="fade-up" data-aos-delay="200">
+            <div class="row gy-4">
+
+              <div class="col-md-6 icon-box position-relative">
+                <i class="bi bi-award"></i>
+                <h4>
+                  <a href="" class="stretched-link">
+                    Missão
+                  </a>
+                </h4>
+
+                <p>
+                  Consultas e tutoriais personalizados na educação,            
+                  ajudando estudantes a estarem melhor preparados.
+                </p>
+              </div>
+
+              <!-- Icon-Box -->
+              <div class="col-md-6 icon-box position-relative">
+                <i class="bi bi-eye"></i>
+                <h4>
+                  <a href="" class="stretched-link"> 
+                    Visão
+                  </a>
+                </h4>
+
+                <p>
+                  Somos peritos no desenvolvimento de websites para as diversas plataformas tecnológicas.
+                </p>
+              </div>
+              <!-- Icon-Box -->
+
+              <div class="col-md-6 icon-box position-relative">
+                <i class="bi bi-card-list"></i>
+                <h4>
+                  <a href="" class="stretched-link">
+                    Valores
+                  </a>
+                </h4>
+                <p>
+                  Cada projecto é desenvolvido em parceria com o cliente,
+                  tendo em vista as diferentes especificidades de cada caso.
+                </p>
+              </div>
+              <!-- Icon-Box -->
+
+              <div class="col-md-6 icon-box position-relative">
+                <i class="bi bi-calendar4-week"></i>
+                <h4>
+                  <a href="" class="stretched-link">
+                    Metas
+                  </a>
+                </h4>
+                <p>
+                  Ensinando práticas para tornar 
+                  suas informações seguras.
+                </p>
+              </div>
+              <!-- Icon-Box -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /About Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="bi bi-emoji-smile"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
+              <p> Clientes Satisfeitos </p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="bi bi-journal-richtext"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
+              <p> Projectos </p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="bi bi-headset"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="1463" data-purecounter-duration="1" class="purecounter"></span>
+              <p> Horas de Suporte </p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="bi bi-people"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1" class="purecounter"></span>
+              <p> Colaboradores </p>
+            </div>
+          </div>
+          <!-- End Stats Item -->
+        </div>
+      </div>
+    </section>
+    <!-- /Stats Section -->
+
+    <!-- Tabs Section -->
+    <section id="tabs" class="tabs section">
+
+      <div class="container">
+        <ul class="nav nav-tabs row  d-flex" data-aos="fade-up" data-aos-delay="100">
+          <li class="nav-item col-3">
+            <a class="nav-link active show" data-bs-toggle="tab" data-bs-target="#tabs-tab-1">
+              <i class="bi bi-mortarboard"></i>
+              <h4 class="d-none d-lg-block"> Consultoria académica </h4>
+            </a>
+          </li>
+          <li class="nav-item col-3">
+            <a class="nav-link" data-bs-toggle="tab" data-bs-target="#tabs-tab-2">
+              <i class="bi bi-laptop"></i>
+              <h4 class="d-none d-lg-block"> Construção de websites </h4>
+            </a>
+          </li>
+          <li class="nav-item col-3">
+            <a class="nav-link" data-bs-toggle="tab" data-bs-target="#tabs-tab-3">
+              <i class="bi bi-tablet"></i>
+              <h4 class="d-none d-lg-block">
+                Construção de Aplicativos
+              </h4>
+            </a>
+          </li>
+          <li class="nav-item col-3">
+            <a class="nav-link" data-bs-toggle="tab" data-bs-target="#tabs-tab-4">
+              <i class="bi bi-key"></i>
+              <h4 class="d-none d-lg-block"> Segurança de Informação </h4>
+            </a>
+          </li>
+        </ul><!-- End Tab Nav -->
+
+        <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
+
+          <div class="tab-pane fade active show" id="tabs-tab-1">
+            <div class="row">
+              <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+                <h3> Melhoria do desempenho académico. </h3>
+                <p class="fst-italic">
+                  Consultas e tutoriais personalizados na área da educação, 
+                  ajudando os alunos a compreender o conteúdo que recebem, 
+                  tornando-se mais bem preparados para passar nos exames e obter notas altas..
+                </p>
+                <ul>
+                  <li>
+                    <i class="bi bi-check2-all"></i>
+                    <spab> Melhore seu desempenho na escola . </spab>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-check2-all"></i> 
+                    <span> Entenda o que lhe foi ensinado </span>.
+                  </li>
+
+                  <li>
+                    <i class="bi bi-check2-all"></i> 
+                    <span> Obtenha notas altas. </span>
+                  </li>
+                </ul>
+                <p>
+                  Oferecemos suporte completo para suas atividades educacionais, 
+                  aulas muito personalizadas, adaptadas especialmente para 
+                  as necessidades específicas de cada aluno.
+                </p>
+              </div>
+
+              <div class="col-lg-6 order-1 order-lg-2 text-center">
+                <img src="assets/img/servicos/working-1.jpg" alt="" class="img-fluid">
+              </div>
+            </div>
+          </div><!-- End Tab Content Item -->
+
+          <div class="tab-pane fade" id="tabs-tab-2">
+            <div class="row">
+              <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+                <h3> Desenvolvimento de Softwares e Páginas Web </h3>
+                <p>
+                  Somos peritos no desenvolvimento de aplicações e websites para as diversas
+                  plataformas tecnológicas, cujo resultado provém da análise recolhida no
+                  processo de consultoria inicial.
+                </p>
+
+                <p class="fst-italic">
+                  Cada projecto é desenvolvido em parceria com o cliente, 
+                  tendo em vista as diferentes especificidades de cada caso.
+                </p>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-check2-all"></i> 
+                    <span> Desenho, Construção e Implementação de Sistemas de Informação baseada
+                          em tecnologias Web e SIG’s (Sistemas de Informação Geográficos).
+                    </span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-check2-all"></i> 
+                    <span> Desenvolvimento e Implementação de ERP’s.</span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-check2-all"></i> 
+                    <span> 
+                      Desenvolvimento de Sistemas de Gestão Académico, Comercial.
+                    </span>
+                  </li>
+                </ul>
+
+                <p>
+                  Nossas aplicações irão lhe ajudar a   melhorar a gestão do seu negócio gerando  
+                  relátorios de faturação, controle de stock e muito mais.
+                </p>
+              </div>
+              <div class="col-lg-6 order-1 order-lg-2 text-center">
+                <img src="assets/img/servicos/working-2.jpg" alt="" class="img-fluid">
+              </div>
+            </div>
+          </div>
+          <!-- End Tab Content Item -->
+
+          <div class="tab-pane fade" id="tabs-tab-3">
+            <div class="row">
+              <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+                <h3> Desenvolvimento de Aplicativos Móveis </h3>
+                <p>
+                  Nossas aplicações irão lhe ajudar a melhorar a gestão do seu negócio gerando 
+                  relátorios de faturação, controlo de stock e muito mais.
+                </p>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-check2-all"></i> 
+                    <span> Aplicações Móveis(Android e iOS).</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="col-lg-6 order-1 order-lg-2 text-center">
+                <img src="assets/img/servicos/working-3.jpg" alt="" class="img-fluid">
+              </div>
+            </div>
+          </div>
+          <!-- End Tab Content Item -->
+
+          <div class="tab-pane fade" id="tabs-tab-4">
+            <div class="row">
+              <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+                <h3> Planeamento e Estratégia </h3>
+                <p>
+                  Sistemas de vídeo vigilância para a sua empresa ou residência para melhorar a sua segurança.
+                  Desenho, planeamento e implementação de redes de computadores, VPN, VoIP e muito mais.
+                </p>
+                <!--p class="fst-italic">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                  magna aliqua.
+                </p-->
+                <ul>
+                  <li>
+                    <i class="bi bi-check2-all"></i> 
+                    <span> Sistemas de Vídeo Vigilância - (SEKURITY). </span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-check2-all"></i> 
+                    <span> Planos estratégicos para segurança cibernética das empresas, produtos e soluções. </span>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-lg-6 order-1 order-lg-2 text-center">
+                <img src="assets/img/servicos/working-4.jpg" alt="" class="img-fluid">
+              </div>
+            </div>
+          </div>
+          <!-- End Tab Content Item -->
+        </div>
+      </div>
+    </section>
+    <!-- /Tabs Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section section-bg dark-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2> SERVIÇOS OFERECIDOS </h2>
+        <!--p>
+          Necessitatibus eius consequatur ex 
+          aliquid fuga eum quidem sint consectetur velit
+        </p-->
+      </div>
+      <!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-mortarboard icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title">
+                  <a href="service-details.html" class="stretched-link"> Consultoria académica </a>
+                </h4>
+
+                <p class="description">
+                  Consultas e tutoriais personalizados na educação,    
+                  ajudando estudantes a estarem melhor preparados.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-laptop icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title">
+                    <a href="service-details.html" class="stretched-link">      
+                      Construção de Softwares 
+                    </a>
+                </h4>
+
+                <p class="description"> 
+                  aplicações e websites para as diversas plataformas tecnológicas, 
+                  cujo resultado provém da análise recolhida no processo de consultoria inicial.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-tablet icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title">
+                  <a href="service-details.html" class="stretched-link">
+                    Construção de Aplicativos
+                  </a>
+                </h4>
+                <p class="description">
+                    aplicações e websites para as diversas plataformas tecnológicas, 
+                    cujo resultado provém da análise recolhida no processo de consultoria inicial.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-key icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title">
+                  <a href="service-details.html" class="stretched-link"> Segurança de Informação </a>
+                </h4>
+                <p class="description">
+                  Práticas para ajudar a proteger suas informações pessoais, empresariais e financeiras.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-exclamation-lg icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title">
+                  <a href="service-details.html" class="stretched-link"> Errata </a>
+                </h4>
+
+                <p class="description">
+                  Identificando erros nas plataformas, livros, manuais e sugerir possíveis correcções.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-currency-exchange icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title">
+                  <a href="service-details.html" class="stretched-link"> Vendas & Negócios </a>
+                </h4>
+                <p class="description">
+                  Venda e aluguer de diversos.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+        </div>
+      </div>
+    </section>
+    <!-- /Services Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Portfolio</h2>
+        <!--p>
+          Diversas soluções disponibilizadas no mercado.
+        </p-->
+      </div>
+      <!-- End Section Title -->
+
+      <div class="container">
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+          <!-- Portfolio Filters -->
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active"> Todos </li>
+            <li data-filter=".filter-app"> Softwares </li>
+            <li data-filter=".filter-product"> Aplicativos </li>
+            <li data-filter=".filter-branding"> Eventos </li>
+            <li data-filter=".filter-books"> Livros </li>
+          </ul>
+          <!-- End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+            <!-- Item 1  Software -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/softwares/product-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> Software </h4>
+                  <p> Desenvolvimento de Soluções de T.I </p>
+                  <a href="assets/img/portfolio/softwares/product-1.jpg" title="Software" data-gallery="portfolio-gallery-app" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Item 1  App -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/app/app-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> App Tem Kumbo </h4>
+                  <p> Localização de ATM </p>
+                  <a href="assets/img/portfolio/app/app-1.jpg" title="App Tem Kumbo" data-gallery="portfolio-gallery-product" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Item 1 Eventos -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/eventos/branding-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> AngoTic 2024 </h4>
+                  <p> Ao lado do Phd. Lumonansoni André </p>
+                  <a href="assets/img/portfolio/eventos/branding-1.jpg" title="AngoTic 2024" data-gallery="portfolio-gallery-branding" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Item 1  Livros -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/livros/books-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> Antes de dizer sim ao casamento </h4>
+                  <p> Livro de Jaime Kemp </p>
+                  <a href="assets/img/portfolio/books-1.jpg" title="Livro 1" data-gallery="portfolio-gallery-book" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Portfolio Item Software 2 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/softwares/product-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> App Tem Kumbo </h4>
+                  <p> Localização de ATM </p>
+                  <a href="assets/img/portfolio/softwares/product-2.jpg" title="App Tem Kumbo" data-gallery="portfolio-gallery-app" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Portfolio Item App 2 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/app/app-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Product 2</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/portfolio/app/app-2.jpg" title="Product 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Portfolio Item Eventos 2 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/eventos/branding-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> Aula de T.L.P </h4>
+                  <p> IPIKK (8056) - Nova Vida </p>
+                  <a href="assets/img/portfolio/eventos/branding-2.jpg" title="Docencia" data-gallery="portfolio-gallery-branding" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Portfolio Item Livros 2 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/livros/books-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> Livro 2</h4>
+                  <p> Desenvolvendo a Literacia </p>
+                  <a href="assets/img/portfolio/livros/books-2.jpg" title="Leitura recomendada" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Portfolio Item Software 3 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/softwares/product-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> Laptop & HD </h4>
+                  <p> Materiais de Desenvolvimento </p>
+                  <a href="assets/img/portfolio/softwares/product-3.jpg" title="Material de DevOp" data-gallery="portfolio-gallery-app" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Portfolio Item App 3 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/app/app-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> Aplicativo Tem Kumbú </h4>
+                  <p> ATM localizados facilmente </p>
+                  <a href="assets/img/portfolio/app/app-3.jpg" title="Tem Kumbú" data-gallery="portfolio-gallery-product" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <!-- Portfolio Item Eventos 3 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/eventos/branding-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> Escritório </h4>
+                  <p> O local de serviço (Santuário) </p>
+                  <a href="assets/img/portfolio/eventos/branding-3.jpg" title="Kundiama Office" data-gallery="portfolio-gallery-branding" class="glightbox preview-link">
+                    <i class="bi bi-zoom-in"></i>
+                  </a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link">
+                    <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/livros/books-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4> Leis bíblicas do Sucesso </h4>
+                  <p> Ponto de vista económico da Bíblia </p>
+                  <a href="assets/img/portfolio/livros/books-3.jpg" title="Branding 3" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="Mais detalhes" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Portfolio Item -->
+          </div>
+          <!-- End Portfolio Container -->
+        </div>
+      </div>
+
+    </section>
+    <!-- /Portfolio Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2> Testemunhos </h2>
+        <p> 
+          Feedback de satisfação de quem já usufruiu de nossos serviços.
+        </p>
+      </div>
+      <!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 10
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+                <h3> Israel </h3>
+                <h4> Ceo &amp; Founder</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  
+                  <span>
+                    Proin iaculis purus consequat sem cure digni ssim donec 
+                    porttitora entum suscipit rhoncus. Accusantium quam, 
+                    ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
+                  </span>
+
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div>
+            <!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+                <h3> Jurelma </h3>
+                <h4> Técnica de Informática </h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>
+                    Export tempor illum tamen malis malis eram quae irure esse labore 
+                    quem cillum quid cillum eram malis quorum velit fore eram velit sunt 
+                    aliqua noster fugiat irure amet legam anim culpa.
+                  </span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+                <h3> Nair Verdiano </h3>
+                <h4> Técnica de GSI </h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>
+                    Enim nisi quem export duis labore cillum quae magna 
+                    enim sint quorum nulla quem veniam duis minim tempor 
+                    labore quem eram duis noster aute amet eram fore quis sint minim.
+                  </span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div>
+            <!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+                <h3>Matt Brandon</h3>
+                <h4>Freelancer</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>
+                    Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos 
+                    export minim fugiat minim velit minim dolor enim duis veniam 
+                    ipsum anim magna sunt elit fore quem dolore labore illum veniam.
+                  </span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div>
+            <!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+                <h3>John Larson</h3>
+                <h4>Entrepreneur</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>
+                    Quis quorum aliqua sint quem legam fore sunt eram 
+                    irure aliqua veniam tempor noster veniam enim culpa labore duis 
+                    sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
+                  </span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div>
+            <!-- End testimonial item -->
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+    </section>
+    <!-- /Testimonials Section -->
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section section-bg dark-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2> Preçários </h2>
+        <p> Preços a medida do seu bolso </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row g-4 g-lg-0">
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="pricing-item">
+              <h3> Consultoria Académica </h3>
+              <h4><sup>Kzs</sup> 1000 <span> / hora </span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span> Resumo do conteúdo. </span></li>
+                <li><i class="bi bi-check"></i> <span> Resolução de exercícios </span></li>
+                <li><i class="bi bi-check"></i> <span> Treinamento de apresentação de trabalho </span></li>
+              </ul>
+              <div class="text-center"><a href="#" class="buy-btn"> Solicita Agora </a></div>
+            </div>
+          </div><!-- End Pricing Item -->
+
+          <div class="col-lg-4 featured" data-aos="zoom-in" data-aos-delay="200">
+            <div class="pricing-item">
+              <h3> Criação do website </h3>
+              <h4><sup>Kzs</sup> 100.000 <span> / total </span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span> Domínio garantido </span></li>
+                <li><i class="bi bi-check"></i> <span> Hospedagem garantida </span></li>
+                <li><i class="bi bi-check"></i> <span> Criação de email corporativo </span></li>
+              </ul>
+              <div class="text-center">
+                <a href="#" class="buy-btn"> Solicita Agora </a>
+              </div>
+            </div>
+          </div><!-- End Pricing Item -->
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="pricing-item">
+              <h3> Auditoria de Segurança </h3>
+              <h4><sup>Kzs</sup> 30.000 <span> / mês </span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span> Verificação do sistema da empresa </span></li>
+                <li><i class="bi bi-check"></i> <span> Relatório de estado </span></li>
+                <li><i class="bi bi-check"></i> <span> Implementação de melhorias de segurança </span></li>
+
+                <li class="na"><i class="bi bi-x"></i> <span> Reparação de equipamentos </span></li>
+                <li class="na"><i class="bi bi-x"></i> <span> Localização do invasor </span></li>
+              </ul>
+              <div class="text-center"><a href="#" class="buy-btn"> Solicitar </a></div>
+            </div>
+          </div>
+          <!-- End Pricing Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Pricing Section -->
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2> Aprendizados do Mês </h2>
+        <p> 
+          Aprenda sobre temas importantes de forma rápida.
+        </p>
+      </div>
+      <!-- End Section Title -->
+
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="faq-container">
+              <!-- Faq item 1 -->
+              <div class="faq-item faq-active">
+                <h3> O que é carnaval? </h3>
+                <div class="faq-content">
+                  <p>
+                    Feugiat pretium nibh ipsum consequat. 
+                    Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. 
+                    Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.
+                  </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+              <!-- End Faq item-->
+
+              <!-- Faq item 2 -->
+              <div class="faq-item">
+                <h3> Quais são os feriádos de Março? </h3>
+                <div class="faq-content">
+                  <p>
+                    Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. 
+                    Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. 
+                    Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa tincidunt dui.
+                  </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+              <!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Dolor sit amet consectetur adipiscing elit pellentesque?</h3>
+                <div class="faq-content">
+                  <p>Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit. Rutrum tellus pellentesque eu tincidunt. Lectus urna duis convallis convallis tellus. Urna molestie at elementum eu facilisis sed odio morbi quis</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+              <!-- End Faq item-->
+            </div>
+          </div>
+          <!-- End Faq Column-->
+        </div>
+      </div>
+    </section>
+    <!-- /Faq Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section section-bg dark-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2> Repositório de Conteúdos </h2>
+        <p> Materiais teóricos, guias e vídeos explicativos organizados por tema. </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+          <!-- Repository 1 -->
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <a href="conteudo-teorico.html" class="team-member w-100 text-decoration-none" style="color: inherit; display: block;">
+              <div class="member-img text-center py-4">
+                <i class="bi bi-book-half" style="font-size: 3rem; color: #f5b942;"></i>
+              </div>
+              <div class="member-info">
+                <h4>Conteúdos Teóricos</h4>
+                <span>Artigos, PDFs e referências para estudo.</span>
+              </div>
+            </a>
+          </div>
+          <!-- End Repository Item -->
+
+          <!-- Repository 2 -->
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+            <a href="videos-explicativos.html" class="team-member w-100 text-decoration-none" style="color: inherit; display: block;">
+              <div class="member-img text-center py-4">
+                <i class="bi bi-play-circle-fill" style="font-size: 3rem; color: #f5b942;"></i>
+              </div>
+              <div class="member-info">
+                <h4>Vídeos Explicativos</h4>
+                <span>Tutoriais curtos e explicações passo a passo.</span>
+              </div>
+            </a>
+          </div>
+          <!-- End Repository Item -->
+
+          <!-- Repository 3 -->
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+            <a href="guias-resumos.html" class="team-member w-100 text-decoration-none" style="color: inherit; display: block;">
+              <div class="member-img text-center py-4">
+                <i class="bi bi-journal-text" style="font-size: 3rem; color: #f5b942;"></i>
+              </div>
+              <div class="member-info">
+                <h4>Guias e Resumos</h4>
+                <span>Resumo de temas, esquemas e dicas práticas.</span>
+              </div>
+            </a>
+          </div>
+          <!-- End Repository Item -->
+
+          <!-- Repository 4 -->
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="400">
+            <a href="biblioteca-por-tema.html" class="team-member w-100 text-decoration-none" style="color: inherit; display: block;">
+              <div class="member-img text-center py-4">
+                <i class="bi bi-folder2-open" style="font-size: 3rem; color: #f5b942;"></i>
+              </div>
+              <div class="member-info">
+                <h4>Biblioteca por Tema</h4>
+                <span>Organização por categoria para fácil acesso.</span>
+              </div>
+            </a>
+          </div>
+          <!-- End Repository Item -->
+        </div>
+      </div>
+    </section>
+    <!-- /Team Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2> Contacto </h2>
+        <!--p> Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit </p-->
+      </div>
+      <!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+          <div class="col-lg-6 ">
+            <div class="row gy-4">
+              <div class="col-lg-12">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="200">
+                  <i class="bi bi-geo-alt"></i>
+                  <h3> Endereço </h3>
+                  <p> Luanda, Kilamba kiaxi, Rua O </p>
+                </div>
+              </div>
+              <!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="300">
+                  <i class="bi bi-telephone"></i>
+                  <h3> Ligar para </h3>
+                  <p> 945560400 / 926436840 / 952142799 </p>
+                </div>
+              </div>
+              <!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="400">
+                  <i class="bi bi-envelope"></i>
+                  <h3> Email </h3>
+                  <p>diassilua.simao@gmail.com</p>
+                </div>
+              </div>
+              <!-- End Info Item -->
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="500">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Seu Nome" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Seu Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Assunto" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="4" placeholder="Mensagem" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading"> Carregando </div>
+                  <div class="error-message"></div>
+                  <div class="sent-message"> Sua mensagem foi enviada. Obrigado! </div>
+
+                  <button type="submit"> Enviar Mensagem </button>
+                </div>
+
+              </div>
+            </form>
+          </div>
+          <!-- End Contact Form -->
+        </div>
+      </div>
+    </section>
+    <!-- /Contact Section -->
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename"> Kundiama </span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p> Rua O, Palanca </p>
+            <p> Luanda, Kilamba kiaxi </p>
+            <p class="mt-3">
+              <strong> Telefone:</strong> 
+              <span> +244 926 436 840 / 952 142 799 </span>
+            </p>
+            
+            <p>
+              <strong> Email: </strong> 
+              <span> diassilua.simao@gmail.com </span>
+            </p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4> Links Úteis </h4>
+          <ul>
+            <li><a href="#"> Home </a></li>
+            <li><a href="#"> Sobre nós </a></li>
+            <li><a href="#"> Serviços </a></li>
+            <li><a href="#"> Termos de serviço </a></li>
+            <li><a href="#"> Políticas de Privacidade </a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4> Nossos Serviços </h4>
+          <ul>
+            <li><a href="#"> Consultoria Académica </a></li>
+            <li><a href="#"> Desenvolvimento Web </a></li>
+            <li><a href="#"> Desenvolvimento App </a></li>
+            <li><a href="#"> Errata </a></li>
+            <li><a href="#"> Marketing </a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4> Nossa Newsletter </h4>
+          <p> Inscreva-se para receber as últimas novidades dos nossos produtos</p>
+
+          <form action="forms/newsletter.php" method="post" class="php-email-form">
+            <div class="newsletter-form">
+              <input type="email" name="email">
+              <input type="submit" value="Inscrever">
+            </div>
+            <div class="loading"> Carregando </div>
+            <div class="error-message"></div>
+            <div class="sent-message"> Sua subscrição foi enviada. Obrigado!</div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>
+        © <span>Copyright</span> 
+        <strong class="px-1 sitename">Kundiama</strong> 
+        <span>All Rights Reserved</span>
+      </p>
+
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> 
+        Distributed by <a href=“https://themewagon.com>ThemeWagon
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

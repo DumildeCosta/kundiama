@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca por Tema | Kundiama</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/repo/biblioteca-por-tema.css" rel="stylesheet">
+</head>
+<body>
+  <header class="repo-header">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="logo">Kundi<span>ama.</span></a>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudo-teorico.html">Conteúdo</a>
+        <a href="videos-explicativos.html">Vídeos</a>
+        <a href="guias-resumos.html">Guias</a>
+      </nav>
+      <button class="btn-add" data-bs-toggle="modal" data-bs-target="#addThemeModal">Adicionar tema</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="repo-banner">
+      <div class="container">
+        <p class="eyebrow">Repositório</p>
+        <h1>Biblioteca por Tema</h1>
+        <p class="subtitle">Navegue pelos conteúdos organizados por categoria.</p>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <div class="filter-bar mb-4">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="educacao">Educação</button>
+        <button class="filter-btn" data-filter="tecnologia">Tecnologia</button>
+        <button class="filter-btn" data-filter="pesquisa">Pesquisa</button>
+      </div>
+      <div class="row g-4" id="themeList">
+        <div class="col-md-6 col-lg-4 theme-card-item" data-category="educacao">
+          <article class="repo-card theme-card">
+            <h3>Educação</h3>
+            <p>Livros, vídeos e materiais sobre ensino, aprendizagem e didática.</p>
+            <a href="#" class="btn-view">Explorar</a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 theme-card-item" data-category="tecnologia">
+          <article class="repo-card theme-card">
+            <h3>Tecnologia</h3>
+            <p>Conteúdos sobre ferramentas digitais, software e inovação.</p>
+            <a href="#" class="btn-view">Explorar</a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 theme-card-item" data-category="pesquisa">
+          <article class="repo-card theme-card">
+            <h3>Pesquisa</h3>
+            <p>Materiais para investigação, metodologia e análise de dados.</p>
+            <a href="#" class="btn-view">Explorar</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="addThemeModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Adicionar tema</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="themeForm">
+            <div class="mb-3">
+              <label class="form-label">Nome do tema</label>
+              <input type="text" class="form-control" name="name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Categoria</label>
+              <input type="text" class="form-control" name="category" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Descrição</label>
+              <textarea class="form-control" name="description" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Guardar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/repo/biblioteca-por-tema.js"></script>
+</body>
+</html>

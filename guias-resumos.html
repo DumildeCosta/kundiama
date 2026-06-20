@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guias e Resumos | Kundiama</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/repo/guias-resumos.css" rel="stylesheet">
+</head>
+<body>
+  <header class="repo-header">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="logo">Kundi<span>ama.</span></a>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudo-teorico.html">Conteúdo</a>
+        <a href="videos-explicativos.html">Vídeos</a>
+        <a href="biblioteca-por-tema.html">Biblioteca</a>
+      </nav>
+      <button class="btn-add" data-bs-toggle="modal" data-bs-target="#addGuideModal">Adicionar guia</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="repo-banner">
+      <div class="container">
+        <p class="eyebrow">Repositório</p>
+        <h1>Guias e Resumos</h1>
+        <p class="subtitle">Materiais rápidos para revisão, estudo e consulta.</p>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <div class="row g-4" id="guideList">
+        <div class="col-md-6 col-lg-4 guide-card-item">
+          <article class="repo-card guide-card">
+            <div class="guide-icon"><i class="bi bi-journal-text"></i></div>
+            <h3>Resumo de Matemática</h3>
+            <p class="meta">12 páginas · Revisão</p>
+            <p class="description">Resumo com fórmulas principais e exemplos para revisão rápida.</p>
+            <a href="#" class="btn-view">Abrir guia</a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 guide-card-item">
+          <article class="repo-card guide-card">
+            <div class="guide-icon"><i class="bi bi-journal-text"></i></div>
+            <h3>Checklist para redação</h3>
+            <p class="meta">5 páginas · Escrita</p>
+            <p class="description">Orientações para organizar ideias, introdução e conclusão.</p>
+            <a href="#" class="btn-view">Abrir guia</a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 guide-card-item">
+          <article class="repo-card guide-card">
+            <div class="guide-icon"><i class="bi bi-journal-text"></i></div>
+            <h3>Mapa mental de biologia</h3>
+            <p class="meta">8 páginas · Estudo</p>
+            <p class="description">Resumo visual com principais temas e relações entre conceitos.</p>
+            <a href="#" class="btn-view">Abrir guia</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="addGuideModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Adicionar guia</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="guideForm">
+            <div class="mb-3">
+              <label class="form-label">Título</label>
+              <input type="text" class="form-control" name="title" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Tema</label>
+              <input type="text" class="form-control" name="theme" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Tamanho</label>
+              <input type="text" class="form-control" name="size" placeholder="12 páginas">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Link</label>
+              <input type="url" class="form-control" name="url" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Descrição</label>
+              <textarea class="form-control" name="description" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Guardar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/repo/guias-resumos.js"></script>
+</body>
+</html>
